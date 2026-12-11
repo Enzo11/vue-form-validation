@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Enzo11/vue-form-validation/master/assets/hero.svg" width="100%" alt="FORM / VALIDATION animated project banner" />
+<img src="https://raw.githubusercontent.com/Enzo11/vue-form-validation/main/assets/hero.svg" width="100%" alt="FORM / VALIDATION animated project banner" />
 
 <sub>OPEN SOURCE PROJECT · A VUE.JS UI EXPERIMENT</sub>
 
